@@ -1,0 +1,93 @@
+filename,category,predicted_category,score,url,title,saved_at
+001.txt,uncertain,economics,1,https://www.fanamc.com/archives/305451,በኦሮሚያ ክልል 20ኛው የብሔሮች ብሔረሰቦችና ሕዝቦች ቀን እየተከበረ ነው,2025-12-01T07:49:22.026617
+001.txt,tech,tech,2,https://www.fanamc.com/archives/305448,ያለ ሕብረ ብሔራዊ አንድነት ሰላማዊና ልማታዊ ጉዞ ማድረግ አይቻልም ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:49:28.996475
+001.txt,economics,economics,3,https://www.fanamc.com/archives/305425,ኢትዮጵያን ለመገንባት የመደመር መንገድ አስፈላጊ ነው ቢቂላ ሁሪሳ (ዶ ር),2025-12-01T07:49:32.925986
+002.txt,uncertain,economics,1,https://www.fanamc.com/archives/305428,የኢትዮጵያን የባሕር በር ጥያቄን ለማስመለስ የሚደረገው ጥረት ቀጥሏል አምባሳደር ጀማል በከር (ዶ ር),2025-12-01T07:49:37.396581
+003.txt,uncertain,sport,1,https://www.fanamc.com/archives/305421,የአየር ኃይል 90ኛ ዓመት ምስረታ በዓልን አስመልክቶ የሚካሄደው የአየር ላይ ትርዒት,2025-12-01T07:49:42.111207
+004.txt,uncertain,economics,1,https://www.fanamc.com/archives/305418,የብሔሮች፣ ብሔረሰቦችና ሕዝቦች ቀንን አስመልክቶ በቡሌ ሆራ የፓናል ውይይት እየተካሄደ ነው,2025-12-01T07:49:47.239242
+005.txt,uncertain,economics,1,https://www.fanamc.com/archives/305406,በዓለም ላይ ከነበሩ ቀደምት ስልጣኔዎች መካከል አንዱ ኢትዮጵያ ውስጥ ነው ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:49:52.740944
+006.txt,uncertain,economics,1,https://www.fanamc.com/archives/305400,ዛሬን ማወቅ ነገን ለመስራት ብቻ ሳይሆን በትክክል ለመተንበይ ያግዛል ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:49:59.153072
+002.txt,economics,economics,4,https://www.fanamc.com/archives/305403,ለኢትዮጵያ ብልጽግና መሰረት ለመጣል በእኩል ፍጥነት መጓዝ አለብን ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:50:05.269451
+007.txt,uncertain,sport,1,https://www.fanamc.com/archives/305397,በአፋር ክልል የእሳተ ገሞራ ፍንዳታ በተከሰተበት አካባቢ አንጻራዊ መረጋጋት ተፈጥሯል ኢንስቲትዩቱ,2025-12-01T07:50:11.519766
+003.txt,economics,economics,2,https://www.fanamc.com/archives/305390,የብሔሮች፣ ብሔረሰቦችና ህዝቦች ቀን የኢትዮጵያን ኅብረ ብሔራዊ አንድነት ያጠናክራል አፈ ጉባኤ አገኘሁ ተሻገር,2025-12-01T07:50:15.837087
+004.txt,economics,economics,2,https://www.fanamc.com/archives/305381,አዲስ አበባ የብዝኃነትና ውበት መገለጫ ናት ከንቲባ አዳነች አቤቤ,2025-12-01T07:50:19.745842
+005.txt,economics,economics,6,https://www.fanamc.com/archives/305366,ከንቲባ አዳነች አቤቤ አዲስ የካፒታል ዕቃ ፋይናንስ ንግድ ሥራ አክሲዮን ማህበር ህንፃን አስመረቁ,2025-12-01T07:50:25.081666
+006.txt,economics,economics,4,https://www.fanamc.com/archives/305380,የሚኒስትሮች ምክር ቤት ባካሄደው መደበኛ ስብሰባ በተለያዩ ጉዳዮች ላይ ተወያይቶ ውሳኔ አሳለፈ,2025-12-01T07:50:29.865621
+007.txt,economics,economics,2,https://www.fanamc.com/archives/305361,ከፍተኛ የትምህርት ተቋማት ዘላቂ ልማትን ለማረጋገጥ ወሳኝ ሚና ሊጫወቱ ይገባል ብርሃኑ ነጋ (ፕ ር),2025-12-01T07:50:35.160835
+008.txt,uncertain,economics,1,https://www.fanamc.com/archives/305406,በዓለም ላይ ከነበሩ ቀደምት ስልጣኔዎች መካከል አንዱ ኢትዮጵያ ውስጥ ነው ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:50:40.043433
+008.txt,economics,economics,4,https://www.fanamc.com/archives/305403,ለኢትዮጵያ ብልጽግና መሰረት ለመጣል በእኩል ፍጥነት መጓዝ አለብን ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:50:45.104962
+009.txt,uncertain,economics,1,https://www.fanamc.com/archives/305400,ዛሬን ማወቅ ነገን ለመስራት ብቻ ሳይሆን በትክክል ለመተንበይ ያግዛል ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:50:50.075647
+010.txt,uncertain,sport,1,https://www.fanamc.com/archives/305397,በአፋር ክልል የእሳተ ገሞራ ፍንዳታ በተከሰተበት አካባቢ አንጻራዊ መረጋጋት ተፈጥሯል ኢንስቲትዩቱ,2025-12-01T07:50:56.327324
+001.txt,accident,accident,10,https://www.fanamc.com/archives/304795,7ኛው የአፍሪካና አውሮፓ ህብረት የመሪዎች ጉባዔ በመጪው ሰኞ ይካሄዳል,2025-12-01T07:51:00.003524
+002.txt,accident,accident,11,https://www.fanamc.com/archives/304728,የቱርክ ቀዳማዊት እመቤት ቤተሰብን የሚያጠናክር ዓለም አቀፋዊ የፖሊሲ ርምጃ እንዲወሰድ ጠየቁ,2025-12-01T07:51:02.461726
+003.txt,accident,accident,10,https://www.fanamc.com/archives/304673,ዩክሬን 100 ተዋጊ ጄቶችን ከፈረንሳይ ልትረከብ ነው,2025-12-01T07:51:05.874705
+004.txt,accident,accident,11,https://www.fanamc.com/archives/304575,ኢራን ድርቅን ለመቋቋም ደመና የማበልጸግ ሥራ ጀመረች,2025-12-01T07:51:08.684560
+011.txt,uncertain,economics,1,https://www.fanamc.com/archives/305451,በኦሮሚያ ክልል 20ኛው የብሔሮች ብሔረሰቦችና ሕዝቦች ቀን እየተከበረ ነው,2025-12-01T07:51:21.698008
+002.txt,tech,tech,2,https://www.fanamc.com/archives/305448,ያለ ሕብረ ብሔራዊ አንድነት ሰላማዊና ልማታዊ ጉዞ ማድረግ አይቻልም ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:51:26.242439
+009.txt,economics,economics,3,https://www.fanamc.com/archives/305425,ኢትዮጵያን ለመገንባት የመደመር መንገድ አስፈላጊ ነው ቢቂላ ሁሪሳ (ዶ ር),2025-12-01T07:51:31.494788
+012.txt,uncertain,economics,1,https://www.fanamc.com/archives/305428,የኢትዮጵያን የባሕር በር ጥያቄን ለማስመለስ የሚደረገው ጥረት ቀጥሏል አምባሳደር ጀማል በከር (ዶ ር),2025-12-01T07:51:37.251433
+013.txt,uncertain,sport,1,https://www.fanamc.com/archives/305421,የአየር ኃይል 90ኛ ዓመት ምስረታ በዓልን አስመልክቶ የሚካሄደው የአየር ላይ ትርዒት,2025-12-01T07:51:41.776399
+014.txt,uncertain,economics,1,https://www.fanamc.com/archives/305418,የብሔሮች፣ ብሔረሰቦችና ሕዝቦች ቀንን አስመልክቶ በቡሌ ሆራ የፓናል ውይይት እየተካሄደ ነው,2025-12-01T07:51:46.770906
+015.txt,uncertain,economics,1,https://www.fanamc.com/archives/305406,በዓለም ላይ ከነበሩ ቀደምት ስልጣኔዎች መካከል አንዱ ኢትዮጵያ ውስጥ ነው ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:51:51.867526
+016.txt,uncertain,economics,1,https://www.fanamc.com/archives/305400,ዛሬን ማወቅ ነገን ለመስራት ብቻ ሳይሆን በትክክል ለመተንበይ ያግዛል ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:51:57.150290
+010.txt,economics,economics,4,https://www.fanamc.com/archives/305403,ለኢትዮጵያ ብልጽግና መሰረት ለመጣል በእኩል ፍጥነት መጓዝ አለብን ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:52:01.621894
+017.txt,uncertain,sport,1,https://www.fanamc.com/archives/305397,በአፋር ክልል የእሳተ ገሞራ ፍንዳታ በተከሰተበት አካባቢ አንጻራዊ መረጋጋት ተፈጥሯል ኢንስቲትዩቱ,2025-12-01T07:52:06.373740
+011.txt,economics,economics,2,https://www.fanamc.com/archives/305390,የብሔሮች፣ ብሔረሰቦችና ህዝቦች ቀን የኢትዮጵያን ኅብረ ብሔራዊ አንድነት ያጠናክራል አፈ ጉባኤ አገኘሁ ተሻገር,2025-12-01T07:52:10.679401
+012.txt,economics,economics,2,https://www.fanamc.com/archives/305381,አዲስ አበባ የብዝኃነትና ውበት መገለጫ ናት ከንቲባ አዳነች አቤቤ,2025-12-01T07:52:15.057921
+013.txt,economics,economics,6,https://www.fanamc.com/archives/305366,ከንቲባ አዳነች አቤቤ አዲስ የካፒታል ዕቃ ፋይናንስ ንግድ ሥራ አክሲዮን ማህበር ህንፃን አስመረቁ,2025-12-01T07:52:19.338782
+014.txt,economics,economics,4,https://www.fanamc.com/archives/305380,የሚኒስትሮች ምክር ቤት ባካሄደው መደበኛ ስብሰባ በተለያዩ ጉዳዮች ላይ ተወያይቶ ውሳኔ አሳለፈ,2025-12-01T07:52:25.231760
+015.txt,economics,economics,2,https://www.fanamc.com/archives/305361,ከፍተኛ የትምህርት ተቋማት ዘላቂ ልማትን ለማረጋገጥ ወሳኝ ሚና ሊጫወቱ ይገባል ብርሃኑ ነጋ (ፕ ር),2025-12-01T07:52:29.715099
+016.txt,economics,economics,2,https://www.fanamc.com/archives/305381,አዲስ አበባ የብዝኃነትና ውበት መገለጫ ናት ከንቲባ አዳነች አቤቤ,2025-12-01T07:52:33.982216
+017.txt,economics,economics,4,https://www.fanamc.com/archives/305380,የሚኒስትሮች ምክር ቤት ባካሄደው መደበኛ ስብሰባ በተለያዩ ጉዳዮች ላይ ተወያይቶ ውሳኔ አሳለፈ,2025-12-01T07:52:38.576364
+018.txt,economics,economics,6,https://www.fanamc.com/archives/305366,ከንቲባ አዳነች አቤቤ አዲስ የካፒታል ዕቃ ፋይናንስ ንግድ ሥራ አክሲዮን ማህበር ህንፃን አስመረቁ,2025-12-01T07:52:43.328067
+019.txt,economics,economics,2,https://www.fanamc.com/archives/305361,ከፍተኛ የትምህርት ተቋማት ዘላቂ ልማትን ለማረጋገጥ ወሳኝ ሚና ሊጫወቱ ይገባል ብርሃኑ ነጋ (ፕ ር),2025-12-01T07:52:47.483824
+005.txt,accident,accident,10,https://www.fanamc.com/archives/304466,ኢራን የሚሳኤልና ድሮን ዐውደ ርዕይ አዘጋጀች,2025-12-01T07:52:49.748903
+006.txt,accident,accident,15,https://www.fanamc.com/archives/304387,ቱርክ C 130 ዕቃ ጫኝ ወታደራዊ አውሮፕላኖቿን ከበረራ አገደች,2025-12-01T07:52:53.739111
+007.txt,accident,accident,10,https://www.fanamc.com/archives/304373,10ኛው የአፍሪካ ህብረትና የተባበሩት መንግሥታት ዓመታዊ ጉባዔ በኢትዮጵያ ይካሄዳል,2025-12-01T07:52:57.258239
+008.txt,accident,accident,15,https://www.fanamc.com/archives/304310,በጆርጂያ በወታደራዊ አውሮፕላን መከስከስ አደጋ የ20 ሰዎች ሕይወት አለፈ,2025-12-01T07:53:00.850781
+018.txt,uncertain,economics,1,https://www.fanamc.com/archives/305451,በኦሮሚያ ክልል 20ኛው የብሔሮች ብሔረሰቦችና ሕዝቦች ቀን እየተከበረ ነው,2025-12-01T07:53:12.385438
+003.txt,tech,tech,2,https://www.fanamc.com/archives/305448,ያለ ሕብረ ብሔራዊ አንድነት ሰላማዊና ልማታዊ ጉዞ ማድረግ አይቻልም ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:53:17.752510
+020.txt,economics,economics,3,https://www.fanamc.com/archives/305425,ኢትዮጵያን ለመገንባት የመደመር መንገድ አስፈላጊ ነው ቢቂላ ሁሪሳ (ዶ ር),2025-12-01T07:53:22.739635
+019.txt,uncertain,economics,1,https://www.fanamc.com/archives/305428,የኢትዮጵያን የባሕር በር ጥያቄን ለማስመለስ የሚደረገው ጥረት ቀጥሏል አምባሳደር ጀማል በከር (ዶ ር),2025-12-01T07:53:26.761143
+020.txt,uncertain,sport,1,https://www.fanamc.com/archives/305421,የአየር ኃይል 90ኛ ዓመት ምስረታ በዓልን አስመልክቶ የሚካሄደው የአየር ላይ ትርዒት,2025-12-01T07:53:31.242485
+021.txt,uncertain,economics,1,https://www.fanamc.com/archives/305418,የብሔሮች፣ ብሔረሰቦችና ሕዝቦች ቀንን አስመልክቶ በቡሌ ሆራ የፓናል ውይይት እየተካሄደ ነው,2025-12-01T07:53:35.898756
+022.txt,uncertain,economics,1,https://www.fanamc.com/archives/305406,በዓለም ላይ ከነበሩ ቀደምት ስልጣኔዎች መካከል አንዱ ኢትዮጵያ ውስጥ ነው ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:53:40.256425
+023.txt,uncertain,economics,1,https://www.fanamc.com/archives/305400,ዛሬን ማወቅ ነገን ለመስራት ብቻ ሳይሆን በትክክል ለመተንበይ ያግዛል ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:53:44.985627
+021.txt,economics,economics,4,https://www.fanamc.com/archives/305403,ለኢትዮጵያ ብልጽግና መሰረት ለመጣል በእኩል ፍጥነት መጓዝ አለብን ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:53:49.449034
+024.txt,uncertain,sport,1,https://www.fanamc.com/archives/305397,በአፋር ክልል የእሳተ ገሞራ ፍንዳታ በተከሰተበት አካባቢ አንጻራዊ መረጋጋት ተፈጥሯል ኢንስቲትዩቱ,2025-12-01T07:53:53.634786
+022.txt,economics,economics,2,https://www.fanamc.com/archives/305390,የብሔሮች፣ ብሔረሰቦችና ህዝቦች ቀን የኢትዮጵያን ኅብረ ብሔራዊ አንድነት ያጠናክራል አፈ ጉባኤ አገኘሁ ተሻገር,2025-12-01T07:53:59.138478
+023.txt,economics,economics,2,https://www.fanamc.com/archives/305381,አዲስ አበባ የብዝኃነትና ውበት መገለጫ ናት ከንቲባ አዳነች አቤቤ,2025-12-01T07:54:03.629514
+024.txt,economics,economics,6,https://www.fanamc.com/archives/305366,ከንቲባ አዳነች አቤቤ አዲስ የካፒታል ዕቃ ፋይናንስ ንግድ ሥራ አክሲዮን ማህበር ህንፃን አስመረቁ,2025-12-01T07:54:08.109972
+025.txt,economics,economics,4,https://www.fanamc.com/archives/305380,የሚኒስትሮች ምክር ቤት ባካሄደው መደበኛ ስብሰባ በተለያዩ ጉዳዮች ላይ ተወያይቶ ውሳኔ አሳለፈ,2025-12-01T07:54:12.580647
+026.txt,economics,economics,2,https://www.fanamc.com/archives/305361,ከፍተኛ የትምህርት ተቋማት ዘላቂ ልማትን ለማረጋገጥ ወሳኝ ሚና ሊጫወቱ ይገባል ብርሃኑ ነጋ (ፕ ር),2025-12-01T07:54:15.944519
+027.txt,economics,economics,7,https://www.fanamc.com/archives/305353,ኢትዮጵያ የዓለም አቀፍ የንግድ መስመሮች አካል መሆን አለባት ጄነራል ፒየር ሺል,2025-12-01T07:54:20.755972
+025.txt,uncertain,economics,1,https://www.fanamc.com/archives/305350,አፍሪካ የሕግ የበላይነትን በማስጠበቅ ዕድገቷን ለማረጋገጥ ወሳኝ ምዕራፍ ላይ ናት አቶ ቴዎድሮስ ምህረት,2025-12-01T07:54:24.917880
+001.txt,sport,sport,4,https://www.fanamc.com/archives/305347,የአዲስ አበባ ከተማ አስተዳደር ካቢኔ በተለያዩ አጀንዳዎች ላይ ተወያይቶ ውሳኔዎችን አሳለፈ,2025-12-01T07:54:29.747747
+026.txt,uncertain,economics,1,https://www.fanamc.com/archives/305334,የሸበሌ ሪዞርት ፕሮጀክት የማጠናቀቂያ ሥራ,2025-12-01T07:54:33.668098
+009.txt,accident,accident,15,https://www.fanamc.com/archives/304106,በጀልባ መስጠም አደጋ የጠፉ በመቶዎች የሚቆጠሩ ሰዎችን ለመታደግ ጥረት እየተደረገ ነው,2025-12-01T07:54:36.599197
+010.txt,accident,accident,12,https://www.fanamc.com/archives/304023,ሰሜን ኮሪያ ባላስቲክ ሚሳኤል አስወነጨፈች,2025-12-01T07:54:38.792881
+011.txt,accident,accident,20,https://www.fanamc.com/archives/303890,በአሜሪካ በጭነት አውሮፕላን መከስከስ አደጋ የ7 ሰዎች ሕይወት አለፈ,2025-12-01T07:54:41.985142
+012.txt,accident,accident,11,https://www.fanamc.com/archives/303851,የአሜሪካ የቀድሞ ምክትል ፕሬዚዳንት ዲክ ቼኒ ከዚህ ዓለም በሞት ተለዩ,2025-12-01T07:54:44.487162
+027.txt,uncertain,economics,1,https://www.fanamc.com/archives/305451,በኦሮሚያ ክልል 20ኛው የብሔሮች ብሔረሰቦችና ሕዝቦች ቀን እየተከበረ ነው,2025-12-01T07:54:52.501366
+004.txt,tech,tech,2,https://www.fanamc.com/archives/305448,ያለ ሕብረ ብሔራዊ አንድነት ሰላማዊና ልማታዊ ጉዞ ማድረግ አይቻልም ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:54:56.298509
+028.txt,economics,economics,3,https://www.fanamc.com/archives/305425,ኢትዮጵያን ለመገንባት የመደመር መንገድ አስፈላጊ ነው ቢቂላ ሁሪሳ (ዶ ር),2025-12-01T07:55:00.802019
+028.txt,uncertain,economics,1,https://www.fanamc.com/archives/305428,የኢትዮጵያን የባሕር በር ጥያቄን ለማስመለስ የሚደረገው ጥረት ቀጥሏል አምባሳደር ጀማል በከር (ዶ ር),2025-12-01T07:55:05.450166
+029.txt,uncertain,sport,1,https://www.fanamc.com/archives/305421,የአየር ኃይል 90ኛ ዓመት ምስረታ በዓልን አስመልክቶ የሚካሄደው የአየር ላይ ትርዒት,2025-12-01T07:55:09.872148
+030.txt,uncertain,economics,1,https://www.fanamc.com/archives/305418,የብሔሮች፣ ብሔረሰቦችና ሕዝቦች ቀንን አስመልክቶ በቡሌ ሆራ የፓናል ውይይት እየተካሄደ ነው,2025-12-01T07:55:14.195873
+031.txt,uncertain,economics,1,https://www.fanamc.com/archives/305406,በዓለም ላይ ከነበሩ ቀደምት ስልጣኔዎች መካከል አንዱ ኢትዮጵያ ውስጥ ነው ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:55:18.303494
+032.txt,uncertain,economics,1,https://www.fanamc.com/archives/305400,ዛሬን ማወቅ ነገን ለመስራት ብቻ ሳይሆን በትክክል ለመተንበይ ያግዛል ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:55:22.975763
+029.txt,economics,economics,4,https://www.fanamc.com/archives/305403,ለኢትዮጵያ ብልጽግና መሰረት ለመጣል በእኩል ፍጥነት መጓዝ አለብን ጠቅላይ ሚኒስትር ዐቢይ (ዶ ር),2025-12-01T07:55:28.351330
+033.txt,uncertain,sport,1,https://www.fanamc.com/archives/305397,በአፋር ክልል የእሳተ ገሞራ ፍንዳታ በተከሰተበት አካባቢ አንጻራዊ መረጋጋት ተፈጥሯል ኢንስቲትዩቱ,2025-12-01T07:55:32.588755
+030.txt,economics,economics,2,https://www.fanamc.com/archives/305390,የብሔሮች፣ ብሔረሰቦችና ህዝቦች ቀን የኢትዮጵያን ኅብረ ብሔራዊ አንድነት ያጠናክራል አፈ ጉባኤ አገኘሁ ተሻገር,2025-12-01T07:55:36.839318
+031.txt,economics,economics,2,https://www.fanamc.com/archives/305381,አዲስ አበባ የብዝኃነትና ውበት መገለጫ ናት ከንቲባ አዳነች አቤቤ,2025-12-01T07:55:41.765205
+032.txt,economics,economics,6,https://www.fanamc.com/archives/305366,ከንቲባ አዳነች አቤቤ አዲስ የካፒታል ዕቃ ፋይናንስ ንግድ ሥራ አክሲዮን ማህበር ህንፃን አስመረቁ,2025-12-01T07:55:45.823722
+033.txt,economics,economics,4,https://www.fanamc.com/archives/305380,የሚኒስትሮች ምክር ቤት ባካሄደው መደበኛ ስብሰባ በተለያዩ ጉዳዮች ላይ ተወያይቶ ውሳኔ አሳለፈ,2025-12-01T07:55:50.297246
+034.txt,economics,economics,2,https://www.fanamc.com/archives/305361,ከፍተኛ የትምህርት ተቋማት ዘላቂ ልማትን ለማረጋገጥ ወሳኝ ሚና ሊጫወቱ ይገባል ብርሃኑ ነጋ (ፕ ር),2025-12-01T07:55:54.211450
+034.txt,uncertain,economics,1,https://www.fanamc.com/archives/305326,በአፍሪካ ብልጽግናን ለማረጋገጥ ተቋማት በፍትህ ላይ ተመስርተው ሊሰሩ ይገባል ፕሬዚዳንት ታዬ አጽቀ ሥላሴ,2025-12-01T07:55:58.306158
+035.txt,economics,economics,11,https://www.fanamc.com/archives/305316,ታማኝ ግብር ከፋዮች ገበያን በማረጋጋት ረገድ የበኩላቸውን ሚና ሊወጡ ይገባል ነጋሽ ዋጌሾ (ዶ ር),2025-12-01T07:56:03.185808
+036.txt,economics,economics,3,https://www.fanamc.com/archives/305312,ኢትዮጵያ ኮፕ 32 ጉባኤን ለማስተናገድ መመረጧ የታዳሽ ኃይል ልማት ቁርጠኝነቷን የሚያረጋግጥ ነው,2025-12-01T07:56:08.356406
+037.txt,economics,economics,2,https://www.fanamc.com/archives/305309,ጥራት ያለው የጤና መድህን አገልግሎት ተደራሽነትን ለማስፋት,2025-12-01T07:56:13.129245
+013.txt,accident,accident,23,https://www.fanamc.com/archives/303784,241 ተሳፋሪዎች ከሞቱበት የአውሮፕላን አደጋ ቢተርፍም ከስቃይ ያልዳነው ራሜሽ,2025-12-01T07:56:16.865649
+014.txt,accident,accident,10,https://www.fanamc.com/archives/303712,ቻይና ሁለቱ ኮሪያዎች ወደ ንግግር እንዲመለሱ እንድታግባባ ተጠየቀች,2025-12-01T07:56:19.925936
+015.txt,accident,accident,10,https://www.fanamc.com/archives/303682,አሜሪካ እና ህንድ በመከላከያ ዘርፍ በጋራ ለመስራት ተስማሙ,2025-12-01T07:56:22.665194
+016.txt,accident,accident,10,https://www.fanamc.com/archives/303618,በአስደናቂ ውጤት የተጠናቀቀው የፕሬዚዳንት ትራምፕና ሺ ጂንፒንግ ውይይት,2025-12-01T07:56:25.875214
